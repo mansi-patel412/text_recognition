@@ -19,3 +19,7 @@ Install the required libraries:
 
 ```bash
 pip install pyttsx3
+
+#Windows users may also need:
+pip install pypiwin32
+
